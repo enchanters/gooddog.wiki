@@ -1,1 +1,1 @@
-story//mode
+story // mode
